@@ -1,0 +1,29 @@
+# WorkingPet 运行依赖
+# 安装：python -m pip install -r requirements.txt
+# 版本下限按开发验证环境整理；Windows 10/11 + Python 3.10+。
+
+# 桌宠图形界面
+PySide6>=6.5,<7
+
+# Windows 桌面自动化与系统信息
+pywinauto>=0.6.8
+pyautogui>=0.9.54
+pywin32>=306
+psutil>=5.9
+
+# Office / 文档 / 表格 / 图片 / PDF
+openpyxl>=3.1
+python-docx>=1.1
+Pillow>=10.0
+PyMuPDF>=1.23
+
+# 离线语音输入（可选能力；缺少时主程序仍可启动，语音按钮会提示依赖缺失）
+vosk>=0.3.45
+sounddevice>=0.4.6
+SpeechRecognition>=3.10
+
+# 说明：
+# 1. PyAudio 仅作为部分声卡的录音兜底，sounddevice 不可用时再安装：
+#    pip install PyAudio
+# 2. Vosk 中文模型不随源码分发，需要时放到 models/vosk-model-small-cn-0.22/。
+# 3. 在线模型调用使用 Python 标准库 urllib，不依赖 openai/requests。

@@ -1,0 +1,38 @@
+# ===== 密钥与本地模型配置（绝不提交） =====
+llm_config.json
+*.key
+*.env
+.env
+
+# ===== 运行时数据 / 记忆 / 演示数据 =====
+agent_data/
+demo_data/
+voice_test_wavs/
+pet_shell/m2_shots/
+*.log
+
+# ===== 可重新下载的本地模型（体积大） =====
+models/
+pet_shell/models/
+
+# ===== 打包产物、依赖库与分享压缩包（仅保留打包配置） =====
+/release/
+/packaging/build/
+/packaging/dist/
+/packaging/app_lib/
+/packaging/pyi_lib/
+*.zip
+
+# ===== Python 缓存与虚拟环境 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# ===== IDE / 系统 =====
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store

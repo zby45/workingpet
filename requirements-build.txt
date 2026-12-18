@@ -1,0 +1,4 @@
+# 打包与开发验证额外依赖
+-r requirements.txt
+
+pyinstaller>=6.0

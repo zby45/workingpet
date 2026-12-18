@@ -1,0 +1,6 @@
+{
+  "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+  "api_key": "在此填入你的 API Key",
+  "model": "在此填入可用的模型或接入点 ID",
+  "fs_mode": "real"
+}
